@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .welcome-box {
+      background-color: #c8102e;
+      color: white;
+      padding: 30px;
+      font-size: 24px;
+      text-align: center;
+      border: 2px solid #a10e25;
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome-box">
+    Welcome!
+  </div>
+</body>
+</html>
